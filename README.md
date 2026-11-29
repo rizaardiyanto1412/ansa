@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/rizaardiyanto1412/ansa"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare"></a>
+  <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
 </p>
 
 <p align="center">
