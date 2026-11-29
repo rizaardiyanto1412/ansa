@@ -17,6 +17,10 @@
   <a href="https://github.com/rizaardiyanto1412/ansa/commits/main"><img src="https://img.shields.io/github/last-commit/rizaardiyanto1412/ansa" alt="Last commit"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives" height="24"></a>
+</p>
+
 <p align="center"><strong>Works with your mailbox</strong></p>
 <p align="center">
   <a href="docs/self-hosting.md#connect-google-workspace-or-gmail"><img src="docs/readme/works-with-email.svg" alt="Works with Gmail and Google Workspace, Microsoft 365, Fastmail, and any IMAP and SMTP mailbox"></a>
@@ -281,7 +285,3 @@ Help Scout is a trademark of its owner. Ansa is not created by, affiliated with,
 Scout. The same is true of FreeScout, Google, Microsoft, Fastmail, Cloudflare, Anthropic (Claude) and
 Cursor, whose names appear
 here only to say what Ansa works with.
-
-<p align="center">
-  <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives" height="24"></a>
-</p>
