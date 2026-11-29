@@ -9,34 +9,53 @@
 
 <p align="center">
   <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/rizaardiyanto1412/ansa"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare"></a>
+  <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/rizaardiyanto1412/ansa" alt="MIT license"></a>
+  <a href="https://github.com/rizaardiyanto1412/ansa/releases/latest"><img src="https://img.shields.io/github/v/release/rizaardiyanto1412/ansa" alt="Latest release"></a>
+  <a href="https://github.com/rizaardiyanto1412/ansa/commits/main"><img src="https://img.shields.io/github/last-commit/rizaardiyanto1412/ansa" alt="Last commit"></a>
+</p>
+
+<p align="center"><strong>Works with your mailbox</strong></p>
+<p align="center">
+  <a href="docs/self-hosting.md#connect-google-workspace-or-gmail"><img src="docs/readme/works-with-email.svg" alt="Works with Gmail and Google Workspace, Microsoft 365, Fastmail, and any IMAP and SMTP mailbox"></a>
+</p>
+
+<p align="center"><strong>And with your AI assistant</strong></p>
+<p align="center">
+  <a href="docs/api.md#connect-an-ai-assistant-mcp"><img src="docs/readme/works-with-ai.svg" alt="Works with Claude, Claude Code, Cursor, and any MCP client"></a>
 </p>
 
 <p align="center">
   <a href="#everything-a-support-team-needs">Features</a> ·
   <a href="#ansa-and-help-scout-side-by-side">Ansa vs Help Scout</a> ·
   <a href="#what-it-costs">What it costs</a> ·
-  <a href="#hosted-ansa-at-helpansacom">Hosted</a> ·
+  <a href="#self-hosted-or-hosted">Self-hosted or hosted</a> ·
   <a href="#get-started">Get started</a> ·
   <a href="docs/self-hosting.md">Self-hosting guide</a>
 </p>
 
-## Hosted Ansa at helpansa.com
+## Self-hosted or hosted
 
-Don't want to run a server? [helpansa.com](https://helpansa.com) runs Ansa for you: the same app,
-with email built in.
+Run Ansa yourself for free, or let [helpansa.com](https://helpansa.com) run it for you. Both are the
+same MIT-licensed code in this repository, with every feature. No feature is held back for the hosted
+plans.
 
-- **Email included.** Each mailbox gets its own address on `helpansa.com`. Forward your support
-  address to it, verify your domain with DNS records, and replies go out from your own address.
-  You don't need an SMTP or IMAP account. You can still connect one if you prefer.
-- **One price for the team.** Starter is $10 a month for 3 mailboxes, Team is $29 for 10, and
-  Business is $79 for unlimited mailboxes with priority support. Every plan has unlimited users,
-  unlimited conversations and every feature.
-- **Nothing to maintain.** Updates, backups and mail delivery are handled for you. Every plan has a
-  30-day money-back guarantee.
+| | Self-hosted | Hosted at helpansa.com |
+|---|---|---|
+| **Price** | Free. You pay for your VPS, or for Cloudflare ($0 to try, $5 a month for a team) | $10 a month for 3 mailboxes, $29 for 10, $79 for unlimited |
+| **Users and conversations** | Unlimited | Unlimited, on every plan |
+| **Features** | All of them | All of them, on every plan |
+| **Setup** | Deploy to Cloudflare in a few clicks, or run one Docker container on a VPS | Sign up and add a mailbox |
+| **Email** | Connect your own SMTP and IMAP account | Built in. Forward your support address, verify your domain, and replies go out from your own address. You can still connect SMTP and IMAP |
+| **Your data** | On your server or in your Cloudflare account | Stored by helpansa.com |
+| **Updates and backups** | You run them. The [self-hosting guide](docs/self-hosting.md) shows how | Done for you |
+| **Support** | GitHub issues | Email, with priority support on the $79 plan |
+| **If it isn't right for you** | Stop the server | 30-day money-back guarantee |
 
-[Start at helpansa.com →](https://helpansa.com)
-
-The code is the same MIT-licensed code in this repository. Self-hosting stays free.
+[Start at helpansa.com →](https://helpansa.com) · [Self-host it →](#get-started)
 
 ## Why Ansa
 
