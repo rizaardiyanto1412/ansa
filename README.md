@@ -9,7 +9,6 @@
 
 <p align="center">
   <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/rizaardiyanto1412/ansa"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare"></a>
-  <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
 </p>
 
 <p align="center">
@@ -275,8 +274,14 @@ domain, the Help Scout import and every setting.
 
 ## Credits
 
-Ansa is [MIT licensed](LICENSE). Its icons are [Lucide](https://lucide.dev)'s.
+Ansa is [MIT licensed](LICENSE). Its icons are [Lucide](https://lucide.dev)'s. The brand logos near the top
+of this page are from [Simple Icons](https://simpleicons.org).
 
 Help Scout is a trademark of its owner. Ansa is not created by, affiliated with, or supported by Help
-Scout. The same is true of FreeScout, Google, Microsoft, Fastmail and Cloudflare, whose names appear
+Scout. The same is true of FreeScout, Google, Microsoft, Fastmail, Cloudflare, Anthropic (Claude) and
+Cursor, whose names appear
 here only to say what Ansa works with.
+
+<p align="center">
+  <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives" height="24"></a>
+</p>
