@@ -132,6 +132,20 @@ Ansa removes `style` attributes and unknown classes. It keeps the `app-*` classe
 | `app-badges`, `app-badge` | A row of small labels. Add `app-badge-ok`, `app-badge-warn`, `app-badge-bad` or `app-badge-info`. |
 | `app-actions`, `app-button` | Small buttons. `app-button-primary` stands out. `app-button-block` is a full-width button. |
 | `app-label`, `app-muted`, `app-divider` | A small heading, grey text, and a line between sections. |
+| `app-menu`, `app-menu-list`, `app-menu-item` | A dropdown. Put `app-menu` on a `<details>`, give its `<summary>` the `app-button` class, and put the links in a `<div class="app-menu-list">`. Each link is an `app-menu-item`: a `<strong>` name and an optional `app-meta` line. It opens below the item and closes on a click outside it. |
+
+A dropdown needs no script:
+
+```html
+<span class="app-actions">
+  <details class="app-menu">
+    <summary class="app-button">Log in as</summary>
+    <div class="app-menu-list">
+      <a class="app-menu-item" href="https://admin.example.com/login?user=1"><strong>Jane</strong><span class="app-meta">jane · administrator</span></a>
+    </div>
+  </details>
+</span>
+```
 
 Plain HTML without classes still works. It looks like an email.
 
