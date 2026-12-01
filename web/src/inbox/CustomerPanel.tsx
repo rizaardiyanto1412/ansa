@@ -26,6 +26,24 @@ function AppPanels({ conversationId, customerId }: { conversationId: number; cus
     staleTime: 60_000,
     refetchOnWindowFocus: false,
   })
+  // An app's dropdown (`<details class="app-menu">`) closes on a click outside it, on a pick, or on Escape, as a menu does.
+  useEffect(() => {
+    const close = (keep?: Node) =>
+      document.querySelectorAll<HTMLDetailsElement>('.app-html details.app-menu[open]').forEach((menu) => {
+        if (!keep || !menu.contains(keep)) menu.open = false
+      })
+    const onPointer = (event: PointerEvent) => close(event.target as Node)
+    const onKey = (event: KeyboardEvent) => event.key === 'Escape' && close()
+    const onClick = (event: MouseEvent) => (event.target as Element).closest?.('.app-html .app-menu-item') && close()
+    document.addEventListener('pointerdown', onPointer)
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('click', onClick)
+    return () => {
+      document.removeEventListener('pointerdown', onPointer)
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('click', onClick)
+    }
+  }, [])
   if (!apps.data?.length) return null
   return (
     <>

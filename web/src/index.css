@@ -413,6 +413,71 @@
   border-top: 1px solid var(--line);
   margin: 12px 0;
 }
+.app-html .app-body:has(.app-menu) {
+  position: relative;
+}
+.app-html .app-menu > summary {
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+.app-html .app-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.app-html .app-menu > summary::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  margin: -3px 1px 0 2px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+}
+.app-html .app-menu[open] > summary {
+  background: var(--sunken);
+  color: var(--fg);
+}
+.app-html .app-menu-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px -8px rgb(0 0 0 / 0.25);
+}
+.app-html .app-menu-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.app-html .app-menu-item:hover {
+  background: var(--sunken);
+  text-decoration: none;
+}
+.app-html .app-menu-item > strong {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.app-html .app-menu-item .app-meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 
 .ProseMirror {
   outline: none;
